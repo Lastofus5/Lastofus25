@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<b:skin><![CDATA[/*
+-----------------------------------------------
+Name : CNMU Cleaning Template
+Designer URL : https://www.cnmu.info
+----------------------------------------------- */
+]]></b:skin>
+</head>
+<body>
+<b:section class='main' id='main' showaddelement='yes'>
+  <b:widget id='HTML1' locked='false' title='' type='HTML'>
+    <b:widget-settings>
+      <b:widget-setting name='content'><![CDATA[<!doctype html>
+
+
+    
+    
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        
+        .animate-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        .group:hover .group-hover\:animate-bounce {
+            animation: bounce 1s infinite;
+        }
+        
+        .group:hover .group-hover\:scale-110 {
+            transform: scale(1.1);
+        }
+        
+        .bg-gradient-custom {
+            background: linear-gradient(135deg, #1e293b 0%, #7f1d1d 50%, #1e293b 100%);
+        }
+        
+        .text-gradient {
+            background: linear-gradient(90deg, #f87171 0%, #fb923c 50%, #fbbf24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .text-gradient-blue {
+            background: linear-gradient(90deg, #60a5fa 0%, #a78bfa 50%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glow-red {
+            box-shadow: 0 0 30px rgba(220, 38, 38, 0.5);
+        }
+        
+        .glow-blue {
+            box-shadow: 0 0 30px rgba(59, 130, 246, 0.5);
+        }
+    </style>
+
+
+    <div id="app" class="min-h-screen bg-gradient-custom flex items-center justify-center p-4">
+        <div class="absolute inset-0 opacity-30" style="background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSAxMCAwIEwgMCAwIDAgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjAzKSIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dyaWQpIi8+PC9zdmc+'); background-position: center;"></div>
+
+        <div id="content" class="relative max-w-md w-full">
+            <!-- Download Card -->
+            <div id="downloadCard" class="block">
+                <div class="absolute -inset-1 rounded-2xl blur-xl opacity-75 animate-pulse" style="background: linear-gradient(90deg, #dc2626 0%, #f97316 50%, #eab308 100%);"></div>
+
+                <div class="relative bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl shadow-2xl overflow-hidden border border-red-500/20">
+                    <div class="absolute top-0 left-0 w-full h-2" style="background: linear-gradient(90deg, #dc2626 0%, #f97316 50%, #eab308 100%);"></div>
+
+                    <div class="p-8">
+                 <!-- Image -->
+<div class="flex items-center justify-center mb-6">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGiGQJx7zfq1dQN4Ka-a1LBQhW_3wZLieeYJsoDtnsHA&amp;s=10" alt="The Last of Us" class="w-40 h-40 object-cover rounded-xl shadow-lg border-4 border-red-600" />
+</div>
+
+
+                        <!-- Title -->
+                        <h1 class="text-4xl font-bold text-center mb-3 text-gradient">
+                            The Last of Us
+                        </h1>
+
+                        <!-- Subtitle -->
+                        <p class="text-center text-gray-300 mb-2 text-lg font-semibold">
+                            Part II Remastered
+                        </p>
+
+                        <!-- Description -->
+                        <p class="text-center text-gray-400 mb-6 text-sm">
+                            Experience the award-winning adventure
+                        </p>
+
+                        <!-- Features -->
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-center text-gray-300 bg-slate-700/50 p-3 rounded-lg">
+                                <svg class="w-5 h-5 text-green-400 mr-3 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-sm">Full Game - Latest Version</span>
+                            </div>
+                            <div class="flex items-center text-gray-300 bg-slate-700/50 p-3 rounded-lg">
+                                <svg class="w-5 h-5 text-green-400 mr-3 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-sm">All DLCs Included</span>
+                            </div>
+                            <div class="flex items-center text-gray-300 bg-slate-700/50 p-3 rounded-lg">
+                                <svg class="w-5 h-5 text-green-400 mr-3 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-sm">100% Safe & Secure</span>
+                            </div>
+                        </div>
+
+                        <!-- Download Button -->
+                        <button onclick="showVerification()" class="w-full bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-700 hover:to-orange-700 text-white font-bold py-4 px-8 rounded-xl shadow-lg transform transition-all duration-200 hover:scale-105 flex items-center justify-center gap-3 text-lg group cursor-pointer border-none" style="box-shadow: 0 10px 25px rgba(220, 38, 38, 0.3);">
+                            <svg class="w-6 h-6 group-hover:animate-bounce" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                            </svg>
+                            Download Now
+                        </button>
+
+                        <!-- Message -->
+                        <p class="text-center text-gray-500 text-xs mt-4">
+                            Free download after quick verification
+                        </p>
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="bg-gradient-to-r from-slate-800 to-slate-900 px-8 py-4 border-t border-red-500/20">
+                        <div class="flex items-center justify-center gap-2 text-gray-400 text-sm">
+                            <svg class="w-4 h-4 text-green-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.293 9.707a1 1 0 010-1.414l4-4a1 1 0 111.414 1.414L7.414 9l3.293 3.293a1 1 0 11-1.414 1.414l-4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Verified & Secure Download</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Verification Card -->
+            <div id="verificationCard" class="hidden">
+                <div class="absolute -inset-1 rounded-2xl blur-xl opacity-75 animate-pulse" style="background: linear-gradient(90deg, #2563eb 0%, #a855f7 50%, #ec4899 100%);"></div>
+
+                <div class="relative bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl shadow-2xl overflow-hidden border border-blue-500/20">
+                    <div class="absolute top-0 left-0 w-full h-2" style="background: linear-gradient(90deg, #2563eb 0%, #a855f7 50%, #ec4899 100%);"></div>
+
+                    <div class="p-8">
+                        <!-- Shield Icon -->
+                        <div class="flex items-center justify-center mb-6">
+                            <div class="bg-gradient-to-br from-blue-600 to-purple-600 p-4 rounded-full shadow-lg animate-pulse">
+                                <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m7.784-4.817a.75.75 0 00-1.052.736M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Title -->
+                        <h2 class="text-3xl font-bold text-center mb-3 text-gradient-blue">
+                            Human Verification
+                        </h2>
+
+                        <!-- Description -->
+                        <p class="text-center text-gray-300 mb-6">
+                            Please verify you're human to unlock your download
+                        </p>
+
+                        <!-- Steps -->
+                        <div class="bg-slate-700/50 rounded-lg p-6 mb-6 border border-blue-500/20">
+                            <div class="flex items-start gap-3 mb-4">
+                                <div class="bg-blue-500/20 p-2 rounded-full mt-1">
+                                    <span class="text-blue-400 font-bold text-sm">1</span>
+                                </div>
+                                <div>
+                                    <p class="text-gray-300 font-semibold mb-1">Complete Verification</p>
+                                    <p class="text-gray-400 text-sm">Click the button below to start</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3 mb-4">
+                                <div class="bg-blue-500/20 p-2 rounded-full mt-1">
+                                    <span class="text-blue-400 font-bold text-sm">2</span>
+                                </div>
+                                <div>
+                                    <p class="text-gray-300 font-semibold mb-1">Follow Instructions</p>
+                                    <p class="text-gray-400 text-sm">Complete the simple verification steps</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <div class="bg-blue-500/20 p-2 rounded-full mt-1">
+                                    <span class="text-blue-400 font-bold text-sm">3</span>
+                                </div>
+                                <div>
+                                    <p class="text-gray-300 font-semibold mb-1">Get Your Game</p>
+                                    <p class="text-gray-400 text-sm">Download starts automatically</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Verification Button -->
+                        <button onclick="goToContentLocker()" class="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-4 px-8 rounded-xl shadow-lg transform transition-all duration-200 hover:scale-105 flex items-center justify-center gap-3 text-lg group cursor-pointer border-none" style="box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);">
+                            <svg class="w-6 h-6 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                            </svg>
+                            Click to Unlock Your Download
+                        </button>
+
+                        <!-- Message -->
+                        <p class="text-center text-gray-500 text-xs mt-4">
+                            This helps us prevent bots and keep downloads free
+                        </p>
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="bg-gradient-to-r from-slate-800 to-slate-900 px-8 py-4 border-t border-blue-500/20">
+                        <div class="flex items-center justify-center gap-2 text-gray-400 text-sm">
+                            <svg class="w-4 h-4 text-green-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Safe & Secure Verification</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const CONTENT_LOCKER_LINK = 'https://d1y3y09sav47f5.cloudfront.net/public/locker.php?it=4386210&key=ebc56';
+
+        function showVerification() {
+            document.getElementById('downloadCard').classList.add('hidden');
+            document.getElementById('verificationCard').classList.remove('hidden');
+        }
+
+        function goToContentLocker() {
+            window.location.href = CONTENT_LOCKER_LINK;
+        }
+    </script>
+
+</!doctype>]]></b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+  </b:widget>
+</b:section>
+</body>
+</html>
